@@ -30,6 +30,9 @@ export default defineConfig({
       '/notes/' : {base:'/notes', items: notesMap},
     },
 
+    // "On this page" rail: h2 + h3 (VitePress defaults to h2 only)
+    outline: [2, 3],
+
     socialLinks: [
       {
         icon: "github",
