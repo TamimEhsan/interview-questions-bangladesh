@@ -1,7 +1,7 @@
 <div align="center">
 	<a href="https://tamimehsan.github.io/interview-questions-bangladesh"><img src="/docs/resource/banner.png" alt="hero" width="500px"/></a>
 	<h1>Interview BD</h1>
-	<h3>A crowd sourced collection of interview questions asked in Bangladeshi Tech companies</h3>
+	<h3>A crowd sourced collection of interview questions asked in Bangladeshi tech companies, universities and banks</h3>
 	<h4>Interviewees | Interviewers | Knowledge test | Practice</h4>
 	<p>
 		<a name="stars"><img src="https://img.shields.io/github/stars/tamimehsan/interview-questions-bangladesh?style=for-the-badge"></a>
@@ -18,8 +18,10 @@
  Visit the site [Interview BD](https://tamimehsan.github.io/interview-questions-bangladesh) to start taking preparation for your next interview!
 
 - 40+ companies
-- 750+ questions
-- 250+ verified solutions to questions
+- 6+ University faculty recruitment questions
+- 1+ Bank IT exam questions (e.g. Bangladesh Bank AD ICT)
+- 800+ questions
+- 300+ verified solutions to questions
 - Company specific guidelines
 - Specialized knowledge on various topics
 

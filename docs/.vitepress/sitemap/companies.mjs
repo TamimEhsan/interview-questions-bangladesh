@@ -57,6 +57,9 @@ const companiesMap = [
       { text: "Stamford University", link: "/sub" },
       { text: 'Sonargaon University', link: "/su"},
       { text: 'World University', link: "/wub" },],
+  },{
+    items: [
+      { text: 'Bangladesh Bank <span class="VPBadge tip">new</span>', link: "/bangladesh-bank" },],
   },
   {
     items: [{ text: "CSE competitions", link: "/competitions" }],
